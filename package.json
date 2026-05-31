@@ -1,0 +1,13 @@
+{
+  "name": "cfgman",
+  "version": "1.0.0",
+  "description": "Simple configuration manager CLI",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "cfgman": "./index.js"
+  },
+  "keywords": ["config", "cli", "configuration"],
+  "author": "windowsupi",
+  "license": "ISC"
+}
